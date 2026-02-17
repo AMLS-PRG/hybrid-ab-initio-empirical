@@ -1,6 +1,6 @@
 #!/bin/bash
-#SBATCH --qos=regular
-##SBATCH --partition=preemption
+#SBATCH --account=pintxo
+#SBATCH --partition=pintxo
 #SBATCH --ntasks=1               # total number of tasks across all nodes
 #SBATCH --ntasks-per-node=1         
 #SBATCH --nodes=1         

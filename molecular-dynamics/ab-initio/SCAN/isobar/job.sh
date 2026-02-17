@@ -11,7 +11,7 @@
 
 pwd; hostname; date
 
-source /scratch/ppena/deepmd-jax-project/.venv/bin/activate
+source /scratch/ppena/hybrid-ab-initio-empirical/.venv/bin/activate
 
 # Show GPU
 echo "GPU:"

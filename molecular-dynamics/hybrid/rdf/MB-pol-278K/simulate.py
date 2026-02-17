@@ -14,7 +14,7 @@ box=np.array(atoms.get_cell())
 initial_position=atoms.get_positions()
 
 sim = TrajDumpSimulation(
-    model_path='../../../../training-process/hybrid/rdf/SCAN-338K/model.pkl',    # Has to be an 'energy' or 'observable' model
+    model_path='../../../../training-process/hybrid/rdf/MB-pol-278K/model.pkl',    # Has to be an 'energy' or 'observable' model
     box=box,                           # Angstroms
     type_idx=type_idx,                 # here the index-element map (e.g. 0-Oxygen, 1-Hydrogen) must match the dataset used to train the model
     mass=[16, 2],            # Oxygen, Hydrogen
