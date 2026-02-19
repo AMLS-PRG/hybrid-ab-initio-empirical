@@ -35,6 +35,6 @@ if os.path.exists(traj_file):
     os.remove(traj_file)
 trajectory = sim.run(
             n_steps,
-            [TrajDump(atoms, traj_file,
-                      2000, vel=True, append=True)],
+            TrajDump(atoms, traj_file,
+                      2000, vel=True),
 )

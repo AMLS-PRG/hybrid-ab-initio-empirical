@@ -13,7 +13,7 @@ pwd; hostname; date
 module purge
 module load Miniforge3
 
-source /scratch/ppiaggi/FitMeltingTemperature/TestDeePMD-JAX/.venv/bin/activate
+source /scratch/ppiaggi/PabloPenaProject/DiffusionCoefficient/.venv/bin/activate
 
 # Show GPU
 echo "GPU:"

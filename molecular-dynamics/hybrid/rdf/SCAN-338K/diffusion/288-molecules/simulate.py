@@ -8,6 +8,7 @@ atoms=ase.io.read('liquid-water-288.data', format="lammps-data")
 
 atomic_numbers=atoms.get_array('type')
 type_idx=np.array(atomic_numbers) - 1
+print(type_idx)
 
 box=np.array(atoms.get_cell())
 

@@ -4,17 +4,18 @@ import numpy as np
 from ase import units
 import os
 
-atoms=ase.io.read('../../../../../liquid-water-288.data', format="lammps-data")
+atoms=ase.io.read('liquid-water-288.data', format="lammps-data")
 
 atomic_numbers=atoms.get_array('type')
 type_idx=np.array(atomic_numbers) - 1
+print(type_idx)
 
 box=np.array(atoms.get_cell())
 
 initial_position=atoms.get_positions()
 
 sim = TrajDumpSimulation(
-    model_path='../../../../../../model.pkl',    # Has to be an 'energy' or 'dplr' model
+    model_path='model.pkl',    # Has to be an 'energy' or 'dplr' model
     box=box,                           # Angstroms
     type_idx=type_idx,                 # here the index-element map (e.g. 0-Oxygen, 1-Hydrogen) must match the dataset used to train the model
     mass=[16, 2],    # Oxygen, Hydrogen

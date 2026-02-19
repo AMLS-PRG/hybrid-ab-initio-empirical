@@ -1,6 +1,4 @@
 #!/bin/bash
-#SBATCH --account=pintxo
-#SBATCH --partition=pintxo
 #SBATCH --ntasks=1               # total number of tasks across all nodes
 #SBATCH --ntasks-per-node=1         
 #SBATCH --nodes=1         
@@ -12,7 +10,10 @@
 
 pwd; hostname; date
 
-source /scratch/ppena/deepmd-jax-project/.venv/bin/activate
+module purge
+module load Miniforge3
+
+source /scratch/ppiaggi/PabloPenaProject/DiffusionCoefficient/.venv/bin/activate
 
 # Show GPU
 echo "GPU:"
