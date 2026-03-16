@@ -33,18 +33,17 @@ git lfs install
 git lfs pull
 ```
 
-Packages required for the DeePMD-JAX software:
-* Python 3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0]
-* JAX 0.6.2
-* Flax 0.10.6
-* Optax 0.2.5
-* JAX MD 0.2.27
-* ASE 3.26.0
-* Matplotlib 3.10.7
-* gpustat 1.1.1
-* IPyKernel 7.1.0
-* seaborn 0.13.2
-* pandas 2.3.3
+The following packages were used in this project:
+- Python 3.11.13
+- JAX 0.9.0.1
+- Flax 0.12.4
+- Optax 0.2.6
+- JAX MD 0.2.27
+- ASE 3.27.0
+- Matplotlib 3.10.8
+- gpustat 1.1.1
+- IPyKernel 7.2.0
+- pandas 3.0.1
 
 ## Download ab initio data
 For reproducing the simulations you need to download the ab initio datasets. You can find them in the following links:
