@@ -1,0 +1,25 @@
+# Python environment and external code
+.venv/
+deepmd-jax/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ab initio training sets (download them, see data/ab-initio/README.md)
+data/ab-initio/SCAN/
+data/ab-initio/MB-pol/
+
+# Large simulation outputs (trajectories). Keep the repository LFS-free.
+*.xyz
+*.raw
+!data/**/type.raw
+!molecular-dynamics/**/dataset/type.raw
+
+# Cluster logs and editor settings
+slurm*
+.vscode/
+
+# Files produced by the notebooks
+notebook/*.pdf
+notebook/*.png
+notebook/tmp/

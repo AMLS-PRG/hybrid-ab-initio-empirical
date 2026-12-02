@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the article below."
+title: "Hybrid ab initio and empirical machine learning models for the potential energy surface: data and scripts"
+authors:
+  - family-names: "Peña-Cano"
+    given-names: "Pablo"
+  - family-names: "Piaggi"
+    given-names: "Pablo M."
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Hybrid Ab Initio and Empirical Machine Learning Models for the Potential Energy Surface"
+  authors:
+    - family-names: "Peña-Cano"
+      given-names: "Pablo"
+    - family-names: "Piaggi"
+      given-names: "Pablo M."
+  journal: "Physical Review Letters"
+  volume: 137
+  issue: 16
+  start: 166102
+  year: 2026
+  doi: "10.1103/x3hc-52cp"

@@ -1,0 +1,47 @@
+# DeepMD-jax: Starting on 1 device(s): [CudaDevice(id=0)]
+# Model loaded from '/gpfs/scratch/cicn2/ppiaggi/HybridAbInitioEmpirical/training-process/hybrid/density/MB-pol-260K/model.pkl'.
+# Initializing the DPJaxCalculator
+Starting variable-cell optimization...
+# Lattice vectors for neighbor images: Max 1 out of 1 candidates.
+Optimization complete.
+
+Relaxed structure:
+  Energy  = -195.501709 eV
+  Volume  = 8189.757650 Å³
+  Density = 1.226240 g/cm³
+
+Generating energy-density curve...
+
+Target density = 1.0423 g/cm³ | Actual density = 1.0423 g/cm³ | Energy = -187.619019 eV
+Target density = 1.0550 g/cm³ | Actual density = 1.0550 g/cm³ | Energy = -188.695251 eV
+Target density = 1.0677 g/cm³ | Actual density = 1.0677 g/cm³ | Energy = -189.692017 eV
+Target density = 1.0804 g/cm³ | Actual density = 1.0804 g/cm³ | Energy = -190.607788 eV
+Target density = 1.0930 g/cm³ | Actual density = 1.0930 g/cm³ | Energy = -191.440918 eV
+Target density = 1.1057 g/cm³ | Actual density = 1.1057 g/cm³ | Energy = -192.194824 eV
+Target density = 1.1184 g/cm³ | Actual density = 1.1184 g/cm³ | Energy = -192.868896 eV
+Target density = 1.1311 g/cm³ | Actual density = 1.1311 g/cm³ | Energy = -193.461975 eV
+Target density = 1.1438 g/cm³ | Actual density = 1.1438 g/cm³ | Energy = -193.978027 eV
+Target density = 1.1565 g/cm³ | Actual density = 1.1565 g/cm³ | Energy = -194.416931 eV
+Target density = 1.1692 g/cm³ | Actual density = 1.1692 g/cm³ | Energy = -194.779846 eV
+Target density = 1.1818 g/cm³ | Actual density = 1.1818 g/cm³ | Energy = -195.067139 eV
+Target density = 1.1945 g/cm³ | Actual density = 1.1945 g/cm³ | Energy = -195.273193 eV
+Target density = 1.2072 g/cm³ | Actual density = 1.2072 g/cm³ | Energy = -195.415955 eV
+Target density = 1.2199 g/cm³ | Actual density = 1.2199 g/cm³ | Energy = -195.492065 eV
+Target density = 1.2326 g/cm³ | Actual density = 1.2326 g/cm³ | Energy = -195.492065 eV
+Target density = 1.2453 g/cm³ | Actual density = 1.2453 g/cm³ | Energy = -195.418152 eV
+Target density = 1.2580 g/cm³ | Actual density = 1.2580 g/cm³ | Energy = -195.281982 eV
+Target density = 1.2706 g/cm³ | Actual density = 1.2706 g/cm³ | Energy = -195.083679 eV
+Target density = 1.2833 g/cm³ | Actual density = 1.2833 g/cm³ | Energy = -194.819336 eV
+Target density = 1.2960 g/cm³ | Actual density = 1.2960 g/cm³ | Energy = -194.488953 eV
+Target density = 1.3087 g/cm³ | Actual density = 1.3087 g/cm³ | Energy = -194.096191 eV
+Target density = 1.3214 g/cm³ | Actual density = 1.3214 g/cm³ | Energy = -193.647949 eV
+Target density = 1.3341 g/cm³ | Actual density = 1.3341 g/cm³ | Energy = -193.136719 eV
+Target density = 1.3467 g/cm³ | Actual density = 1.3467 g/cm³ | Energy = -192.566406 eV
+Target density = 1.3594 g/cm³ | Actual density = 1.3594 g/cm³ | Energy = -191.940491 eV
+Target density = 1.3721 g/cm³ | Actual density = 1.3721 g/cm³ | Energy = -191.257812 eV
+Target density = 1.3848 g/cm³ | Actual density = 1.3848 g/cm³ | Energy = -190.520630 eV
+Target density = 1.3975 g/cm³ | Actual density = 1.3975 g/cm³ | Energy = -189.733459 eV
+Target density = 1.4102 g/cm³ | Actual density = 1.4102 g/cm³ | Energy = -188.891418 eV
+
+Done.
+Results written to energy_density.dat
